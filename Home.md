@@ -1,1 +1,2 @@
 # Welcome to the linx4py wiki!
+Linx4Py is a python wrapper for which is a distributed communication protocol. For installation instruction see the README file on the project [github page](https://github.com/AltenSesto/linx4py).
