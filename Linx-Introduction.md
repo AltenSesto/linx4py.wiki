@@ -7,6 +7,31 @@ Linx is a distributed communication protocol for message passing based interproc
 ### Layered Architecture
 Linx has a layered architecture consisting of two layers, namely the RLNH layer and the Connection Manager layer. The RLNH layer corresponds to the session layer in the OSI model and implements IPC functions such as name name resolution of endpoints [\[1\]](http://linx.sourceforge.net/linxdoc/doc/linxprotocols/book-linx-protocols-html/index.html). The Connection Manager layer handles the link layer of the OSI model. There are several available connection managers for Linx which each provide support for various different communication media. 
 
+## Installation
+LINX
+
+Linux Kernel 3.2 Patch
+
+For Linux kernel version 3.2 you will have to download the LINX kernel patch
+Installation on Ubuntu
+
+Linx has been confirmed to compile and run on Ubuntu 12.04 with kernel version 3.2.0-55-generic.
+To install the linux kernel required to run linx, run the following commands
+sudo apt-get install linux-headers-3.2.0-55-generic
+sudo apt-get install linux-image-3.2.0-55-generic
+Change grub, so that the new kernel is started at reboot.
+- Restart the computer when the new kernel has been installed.
+The following steps will install LINX on Ubuntu 12.04:
+Download LINX v2.5.1 from http://sourceforge.net/projects/linx/
+Unpack the source files and change into the linx-2.5.1 folder
+Run the following commands in the folder:
+```
+patch -p1 < linx kernel 3.2.patch
+./configure
+make
+cd net/linx
+make
+```
 ## Useful Links
 
 You can download Linx at the following site:
