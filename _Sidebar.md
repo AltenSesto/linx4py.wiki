@@ -1,3 +1,3 @@
 ## [[home]]
-## [[Linx Introduction]]
+## [[Linx Installation Guide]]
 ## [[Basic-Usage]]
