@@ -9,11 +9,6 @@ Linx has a layered architecture consisting of two layers, namely the RLNH layer 
 
 ## Installation
 
-Linux Kernel 3.2 Patch
-
-
-Installation on Ubuntu
-
 Linx has been confirmed to compile and run on Ubuntu 12.04 with kernel version 3.2.0-55-generic. For Linux kernel version 3.2 you will have to download the LINX kernel patch. The patch is included in the linx4py source code.
 
 To install the linux kernel required to run linx, run the following commands
