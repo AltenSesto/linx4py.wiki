@@ -23,7 +23,7 @@ sudo apt-get install linux-headers-3.2.0-55-generic
 sudo apt-get install linux-image-3.2.0-55-generic
 ```
 
-Change grub, so that the new kernel is started at reboot. Restart the computer when the new kernel has been installed.
+Change grub, so that the new kernel is started at system boot. Restart the computer when the new kernel has been installed.
 
 ### Installation on ubuntu
 The following steps will install LINX on Ubuntu 12.04:
